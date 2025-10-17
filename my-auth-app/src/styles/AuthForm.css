@@ -11,7 +11,7 @@
     animation: fadeIn var(--transition-speed) ease-in;
 }
 
-/* Header Text */
+
 .auth-header h1 {
     color: var(--primary-color);
     margin-bottom: 5px;
@@ -24,7 +24,7 @@
     font-size: 1rem;
 }
 
-/* Form Layout and Inputs */
+
 .auth-form {
     display: flex;
     flex-direction: column;
@@ -39,14 +39,13 @@
     transition: border-color var(--transition-speed), box-shadow var(--transition-speed);
 }
 
-/* Input Focus Animation (Key to Aesthetic Look) */
 .auth-form input:focus {
     border-color: var(--primary-color);
     outline: none;
-    box-shadow: 0 0 0 3px rgba(123, 67, 151, 0.1); /* Soft purple glow */
+    box-shadow: 0 0 0 3px rgba(123, 67, 151, 0.1);
 }
 
-/* Submit Button */
+
 .submit-button {
     background-image: linear-gradient(to right, var(--primary-color), var(--secondary-color));
     color: white;
@@ -72,7 +71,6 @@
     transform: translateY(0);
 }
 
-/* Links (Forgot Password, Switch Auth Type) */
 .forgot-password, .form-footer a {
     color: var(--primary-color);
     text-decoration: none;
@@ -83,7 +81,7 @@
 .forgot-password {
     text-align: right;
     display: block;
-    margin-top: -5px; /* Adjust spacing */
+    margin-top: -5px; 
 }
 
 .form-footer {
@@ -97,7 +95,7 @@
     text-decoration: underline;
 }
 
-/* Simple Fade-in Animation for the Form */
+
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -109,7 +107,7 @@
     }
 }
 
-/* Responsive adjustment */
+
 @media (max-width: 480px) {
     .auth-container {
         padding: 25px;

@@ -12,7 +12,6 @@ const AuthForm = ({ formType, onSubmit }) => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Basic validation and data collection
     const formData = { email, password };
     if (isSignup) {
       if (password !== confirmPassword) {
@@ -22,7 +21,6 @@ const AuthForm = ({ formType, onSubmit }) => {
       formData.username = username;
     }
     
-    // Call the parent component's submit function
     onSubmit(formData, formType);
   };
 

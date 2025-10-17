@@ -1,7 +1,7 @@
 :root {
-  --primary-color: #7b4397;    /* A nice lavender/purple */
-  --secondary-color: #dc2430;  /* A contrasting soft red */
-  --background-color: #f4f6f9; /* Light, soft gray background */
+  --primary-color: #7b4397;    
+  --secondary-color: #dc2430; 
+  --background-color: #f4f6f9; 
   --form-bg-color: #ffffff;
   --text-color: #333333;
   --shadow-light: 0 4px 10px rgba(0, 0, 0, 0.05);

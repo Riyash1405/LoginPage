@@ -4,7 +4,6 @@ import AuthForm from '../components/AuthForm';
 const SignupPage = () => {
   const handleSignup = (data, type) => {
     console.log(`Submitting ${type} data:`, data);
-    // ➡️ Integrate your actual API call here
     alert(`Attempting signup for ${data.email}`);
   };
 

@@ -1,11 +1,15 @@
-import React from 'react';
-import AuthForm from '../components/AuthForm';
+import React from "react";
+import { useNavigate } from "react-router-dom";
+import AuthForm from "../components/AuthForm";
 
 const LoginPage = () => {
+  const navigate = useNavigate();
+
   const handleLogin = (data, type) => {
     console.log(`Submitting ${type} data:`, data);
-    // ➡️ Integrate your actual API call here (e.g., fetch, axios)
     alert(`Attempting login for ${data.email}`);
+
+    navigate("/dashboard");
   };
 
   return (

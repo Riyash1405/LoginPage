@@ -1,6 +1,6 @@
 @import url('_variables.css');
 
-/* Global Reset and Typography */
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -14,7 +14,7 @@ body {
     min-height: 100vh;
 }
 
-/* Page Layout - Centering the form */
+
 .page-layout {
     display: flex;
     justify-content: center;
